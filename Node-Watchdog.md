@@ -1,4 +1,4 @@
-### NANO Node Watchdog
+### Banano Node Watchdog
 The latest versions of the stack also includes a node watcher as a separate service.
 
 The **banano-node-watchdog** container will perform a basic node health-check every hour (starting from the time it was first initialized). The check results are based:
