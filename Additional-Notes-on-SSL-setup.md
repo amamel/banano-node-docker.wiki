@@ -6,13 +6,19 @@
 
 * To display informations about your existing certificates, use the following command:
 
-```$ docker exec nginx-proxy-letsencrypt /app/cert_status```
+```
+$ docker exec nginx-proxy-letsencrypt /app/cert_status
+```
 
 * To force the nginx-proxy-letsencrypt container to renew all certificates that are currently in use use the following command:
 
-```$ docker exec nginx-proxy-letsencrypt /app/force_renew```
+```
+$ docker exec nginx-proxy-letsencrypt /app/force_renew
+```
 
 * If you're using an third-party firewall like [UFW](https://help.ubuntu.com/community/UFW) and have already applied the iptables security fix [How to fix the Docker and UFW security flaw](https://www.techrepublic.com/article/how-to-fix-the-docker-and-ufw-security-flaw/) (_highly recommended_), you should also verify that the port 443 required by the SSL setup is accepting incoming connections. In case of UFW the required commands to enable the port and reload your firewall are the following:
 
-`$ sudo ufw allow 443`
-`$ sudo ufw reload`
+```
+$ sudo ufw allow 443
+$ sudo ufw reload
+```
